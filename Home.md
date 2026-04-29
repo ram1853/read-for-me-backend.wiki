@@ -1,4 +1,4 @@
 Welcome to the read-for-me-backend wiki!
 
-<img width="3543" height="772" alt="read_for_me_-_accessible_document_reader" src="https://github.com/user-attachments/assets/f3c8cec0-16bb-4760-aba9-5f3de0039cd2" />
+<img width="3543" height="772" alt="architecture_v4" src="https://github.com/user-attachments/assets/2c5d1fea-3dd0-47cc-bbaf-71ff66e66c82" />
 

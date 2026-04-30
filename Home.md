@@ -216,7 +216,7 @@ TTL attribute: `TimeToExist` (Unix timestamp, items expire after 24 hours)
 | Attribute | Type | Set by | Description |
 |---|---|---|---|
 | `jobId` | String | `text-extractor` | UUID generated at upload time |
-| `userId` | String | `text-extractor` | Currently hardcoded; intended for multi-user isolation |
+| `userId` | String | `text-extractor` | intended for multi-user isolation |
 | `status` | String | Each Lambda | Current pipeline stage (see below) |
 | `inputS3Key` | String | `text-extractor` | S3 key of the uploaded document |
 | `outputS3Key` | String | `audio-generator` | S3 key of the generated MP3 |

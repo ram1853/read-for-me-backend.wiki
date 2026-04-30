@@ -2,7 +2,7 @@ Welcome to the read-for-me-backend wiki!
 # ReadForMe — Project Wiki
 
 > This wiki covers the internal design, infrastructure decisions, and component details.
-> For setup and project structure, see the [README](https://github.com/<your-username>/read-for-me#readme).
+> For setup and project structure, see the [README](https://github.com/ram1853/read-for-me#readme).
 
 ---
 

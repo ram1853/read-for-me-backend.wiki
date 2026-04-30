@@ -85,7 +85,7 @@ Returns a pre-signed S3 PUT URL for direct browser upload.
 ```json
 {
   "userName": "user@example.com",
-  "fileName": "document.pdf",
+  "fileName": "document.jpg",
   "audioLanguage": "en"
 }
 ```
@@ -95,7 +95,7 @@ Returns a pre-signed S3 PUT URL for direct browser upload.
 ```json
 {
   "url": "https://read-for-me.s3.amazonaws.com/...",
-  "content_type": "application/pdf",
+  "content_type": "image/jpeg",
   "job_id": "550e8400-e29b-41d4-a716-446655440000"
 }
 ```

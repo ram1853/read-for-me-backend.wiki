@@ -296,13 +296,14 @@ Trigger: push to `main` (README changes excluded via `paths-ignore`)
 read-for-me/
 └── {userName}/
     └── files/
-        ├── document.pdf          # uploaded document
+        ├── document.jpg          # uploaded document
         └── document.mp3          # generated audio (same path, extension replaced)
 ```
 
 Object metadata on the uploaded document (set via pre-signed URL params):
 - `x-amz-meta-job_id` — the UUID for this job
 - `x-amz-meta-audio_language` — the target language code (e.g. `en`, `hi`, `fr`)
+- `x-amz-meta-user_name` — authenticated user name
 
 ### `read-for-me-frontend` (deployment artifact)
 

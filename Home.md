@@ -46,7 +46,7 @@ Authentication uses **Cognito OAuth2 Authorization Code flow** (no PKCE — the 
 
 | Token | Storage | Validity | Notes |
 |---|---|---|---|
-| ID Token | `sessionStorage` | 5 minutes | Used as the `Authorization` header on API calls |
+| ID Token | `sessionStorage` | Default (1 hour) | Used as the `Authorization` header on API calls |
 | Access Token | `sessionStorage` | Default (1 hour) | Not actively used by the app |
 | Refresh Token | `sessionStorage` | Default (30 days) | Used to silently obtain a new ID token when expired |
 

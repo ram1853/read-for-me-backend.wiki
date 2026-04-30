@@ -66,7 +66,7 @@ Authentication uses **Cognito OAuth2 Authorization Code flow** (no PKCE — the 
 - **App Client**: Authorization Code grant, scopes `email openid phone`.
 - **Hosted UI**: Cognito Managed Login (default branding).
 - **Callback / Logout URLs**: set to the Amplify `dev` branch URL, generated at deploy time by Terraform.
-- **ID token validity**: 5 minutes (short-lived by design; refresh token handles re-issuance silently).
+- **ID token validity**: 1 hour (short-lived by design; refresh token handles re-issuance silently).
 
 ---
 
